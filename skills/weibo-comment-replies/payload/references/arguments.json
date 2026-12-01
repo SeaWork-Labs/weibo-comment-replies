@@ -1,0 +1,51 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "id",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "主评论ID",
+      "descriptionEn": "Comment ID",
+      "example": "5283574244704555",
+      "schema": {
+        "type": "string",
+        "description": "主评论ID/Comment ID",
+        "title": "Id"
+      }
+    },
+    {
+      "name": "count",
+      "in": "query",
+      "required": false,
+      "type": "integer",
+      "descriptionZh": "子评论数量",
+      "descriptionEn": "Number of sub-comments",
+      "example": "10",
+      "schema": {
+        "type": "integer",
+        "description": "子评论数量/Number of sub-comments",
+        "default": 10,
+        "title": "Count"
+      }
+    },
+    {
+      "name": "max_id",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "分页标识",
+      "descriptionEn": "Page identifier",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "分页标识/Page identifier",
+        "default": "",
+        "title": "Max Id"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}

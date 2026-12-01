@@ -1,0 +1,6 @@
+{
+  "key": "weibo.comment.replies",
+  "slug": "weibo-comment-replies",
+  "name": "微博评论回复采集",
+  "version": "1.0.1"
+}
